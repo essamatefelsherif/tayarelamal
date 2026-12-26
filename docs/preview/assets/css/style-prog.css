@@ -9,6 +9,17 @@
 body{
 	font-family: "Noto Naskh Arabic";
 	color: darkslategray;
+	background-color: lightgray;
+}
+
+.topic{
+	background-color: #fbfbfb;
+	padding: 0.5em 1em;
+	border: 1px solid rgb(192, 192, 192);
+	border-radius: 36px;
+	box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.6), 1px 1px 3px rgba(0, 0, 0, 0.6);
+	width: 90%;
+	margin: 0 auto;
 }
 
 h3, h4{
@@ -37,7 +48,9 @@ a:visited{
 }
 
 table{
-	width: 100%;
+	width: 90%;
+	margin: 0 auto;
+	table-layout: fixed;
 }
 
 td, th{
@@ -64,10 +77,28 @@ tr > td:first-child{
 	color: maroon;
 }
 
-hr.separator{
-    display: none;
-	width: 75%;
-	margin: 0 auto;
-	border :none;
-	border-top: 2px dotted #999999;
+table ul{
+	list-style-position: inside;
+	margin-inline-start: 0;
+	padding-inline-start: 0;
+}
+
+.separator{
+	font-size: 1em;
+}
+
+@media print{
+
+	@page{
+		size: A4;
+		margin: 0.5in;
+	}
+
+	#toc{
+		page-break-after: always;
+	}
+
+	#final{
+		page-break-before: always;
+	}
 }
